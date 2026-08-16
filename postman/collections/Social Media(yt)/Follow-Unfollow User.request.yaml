@@ -1,0 +1,6 @@
+$kind: http-request
+name: Follow/Unfollow User
+description: ""
+url: "{{ROOT_URL}}/users/djd/follow-unfollow"
+method: GET
+order: 4483280487255605

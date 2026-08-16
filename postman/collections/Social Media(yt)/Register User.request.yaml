@@ -1,0 +1,22 @@
+$kind: http-request
+name: Register User
+url: "{{ROOT_URL}}/users/register?fullName=&email=&password=&confirmPassword="
+method: POST
+queryParams:
+  - key: fullName
+    value: ""
+    disabled: false
+    description: ""
+  - key: email
+    value: ""
+    disabled: false
+    description: ""
+  - key: password
+    value: ""
+    disabled: false
+    description: ""
+  - key: confirmPassword
+    value: ""
+    disabled: false
+    description: ""
+order: 1786369701762

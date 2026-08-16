@@ -1,0 +1,9 @@
+$kind: http-request
+name: Change User Avatar
+description: ""
+url: "{{ROOT_URL}}/users/avatar"
+method: POST
+body:
+  type: json
+  content: ""
+order: 4485227451567525

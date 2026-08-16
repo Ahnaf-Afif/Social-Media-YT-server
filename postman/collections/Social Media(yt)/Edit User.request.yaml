@@ -1,0 +1,9 @@
+$kind: http-request
+name: Edit User
+description: ""
+url: "{{ROOT_URL}}/users/lkasdfj"
+method: PATCH
+body:
+  type: json
+  content: ""
+order: 4477199878395324

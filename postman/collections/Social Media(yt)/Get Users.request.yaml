@@ -1,0 +1,6 @@
+$kind: http-request
+name: Get Users
+description: ""
+url: "{{ROOT_URL}}/users"
+method: GET
+order: 3971160276941051
