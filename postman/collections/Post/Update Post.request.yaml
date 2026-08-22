@@ -1,0 +1,13 @@
+$kind: http-request
+name: Update Post
+description: ""
+url: "{{ROOT_URL}}/posts/slkfdj"
+method: PATCH
+body:
+  type: json
+  content: ""
+auth:
+  type: bearer
+  credentials:
+    token: ""
+order: 4159259718904615

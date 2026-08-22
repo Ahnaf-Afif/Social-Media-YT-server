@@ -1,0 +1,8 @@
+$kind: http-request
+name: Get Following Post
+description: ""
+url: "{{ROOT_URL}}/posts/following"
+method: GET
+auth:
+  type: noauth
+order: 4487851724954003

@@ -1,0 +1,6 @@
+$kind: http-request
+name: Get Post
+description: ""
+url: "{{ROOT_URL}}/posts/dkjasfdlk "
+method: GET
+order: 2355655107029148

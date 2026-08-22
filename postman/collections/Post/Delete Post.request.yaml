@@ -1,0 +1,8 @@
+$kind: http-request
+name: Delete Post
+description: ""
+url: "{{ROOT_URL}}/posts/lasdkfj"
+method: DELETE
+auth:
+  type: noauth
+order: 4314666484193647

@@ -1,6 +1,6 @@
 $kind: http-request
 name: Get User
 description: ""
-url: "{{ROOT_URL}}/users/slkdfjjasldfj"
+url: "{{ROOT_URL}}/users/6a7b2d75856e198c7cb4a691"
 method: GET
 order: 2419996682768672

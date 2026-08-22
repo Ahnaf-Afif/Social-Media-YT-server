@@ -1,0 +1,19 @@
+$kind: http-request
+name: Change User Avatar
+description: ""
+url: "{{ROOT_URL}}/users/avatar"
+method: POST
+body:
+  type: formdata
+  content:
+    - type: file
+      key: avatar
+      src:
+        - /home/afif/Downloads/MERN.png
+      description: ""
+      disabled: false
+auth:
+  type: bearer
+  credentials:
+    token: ""
+order: 4485227451567525

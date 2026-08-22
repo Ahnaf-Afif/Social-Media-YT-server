@@ -1,0 +1,10 @@
+$kind: http-request
+name: Follow/Unfollow User
+description: ""
+url: "{{ROOT_URL}}/users/6a7f1f7ede40f15d1131f523/follow-unfollow"
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: ""
+order: 4483280487255605

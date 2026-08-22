@@ -1,0 +1,8 @@
+$kind: http-request
+name: Create Bookmark
+description: ""
+url: "{{ROOT_URL}}/posts/asdf/bookmark"
+method: GET
+auth:
+  type: noauth
+order: 4502103201325113

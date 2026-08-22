@@ -1,0 +1,8 @@
+$kind: http-request
+name: Like/Dislike Post
+description: ""
+url: "{{ROOT_URL}}/posts/ds/like"
+method: GET
+auth:
+  type: noauth
+order: 4479997878149082

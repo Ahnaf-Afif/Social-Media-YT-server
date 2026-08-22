@@ -1,0 +1,8 @@
+$kind: http-request
+name: Get Bookmarks
+description: ""
+url: "{{ROOT_URL}}/users/bookmarks"
+method: GET
+auth:
+  type: noauth
+order: 4487008055096117

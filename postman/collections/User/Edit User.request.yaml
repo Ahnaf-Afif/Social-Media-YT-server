@@ -1,0 +1,15 @@
+$kind: http-request
+name: Edit User
+description: ""
+url: "{{ROOT_URL}}/users/6a7f1f7ede40f15d1131f523"
+method: PATCH
+body:
+  type: urlencoded
+  content:
+    fullName: jamil jamil
+    bio: "hey i am jamil "
+auth:
+  type: bearer
+  credentials:
+    token: ""
+order: 4477199878395324

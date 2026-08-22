@@ -1,0 +1,17 @@
+$kind: http-request
+name: Register User
+url: "{{ROOT_URL}}/users/register?fullName=&email=&password=&confirmPassword="
+method: POST
+queryParams:
+  fullName: ""
+  email: ""
+  password: ""
+  confirmPassword: ""
+body:
+  type: urlencoded
+  content:
+    fullName: Jamil
+    email: jamil@gmail.com
+    password: afif123
+    confirmPassword: afif123
+order: 1786369701762

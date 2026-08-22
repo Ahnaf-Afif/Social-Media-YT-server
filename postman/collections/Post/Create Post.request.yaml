@@ -1,0 +1,24 @@
+$kind: http-request
+name: Create Post
+description: ""
+url: "{{ROOT_URL}}/posts"
+method: POST
+body:
+  type: formdata
+  content:
+    - type: text
+      key: body
+      value: this is my first post
+      description: ""
+      disabled: false
+    - type: file
+      key: image
+      src:
+        - /home/afif/Pictures/Screenshots/Screenshot From 2026-08-22 16-00-54.png
+      description: ""
+      disabled: false
+auth:
+  type: bearer
+  credentials:
+    token: 6a7b2d75856e198c7cb4a691
+order: 1787308265123
